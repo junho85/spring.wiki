@@ -6,3 +6,4 @@ Welcome to the spring wiki!
 
 ## 약어
 * DAO - Data Access Object
+* JDBC - Java Database Connectivity
